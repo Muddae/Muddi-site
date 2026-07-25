@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 380" width="320" height="380">
+  <rect width="320" height="380" fill="#131820"/>
+  <circle cx="160" cy="140" r="58" fill="#1E2430"/>
+  <path d="M60 380c0-66 45-108 100-108s100 42 100 108z" fill="#1E2430"/>
+  <text x="160" y="352" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#5A6070">Replace with headshot.jpg</text>
+</svg>
