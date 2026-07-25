@@ -249,11 +249,19 @@ export default function Home() {
 
       <main id="main">
         {/* ── Section 1: Hero ── */}
-        <section ref={heroRef} className="border-b border-line">
-          <div className="mx-auto max-w-5xl px-5 pb-16 pt-16 md:pt-24">
-            <Eyebrow>Meta Ads · Home Services</Eyebrow>
+        <section ref={heroRef} className="relative overflow-hidden border-b border-line">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -top-32 left-1/2 h-[480px] w-[720px] -translate-x-1/2 bg-[radial-gradient(ellipse_at_center,rgba(167,139,250,0.1),transparent_65%)]"
+          />
+          <div className="relative mx-auto max-w-5xl px-5 pb-16 pt-16 md:pt-24">
+            <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-surface px-4 py-1.5 font-sans text-[12px] font-semibold uppercase tracking-[0.08em] text-accent">
+              Meta Ads · Home Services
+            </p>
             <h1 className="max-w-3xl font-display text-4xl font-bold leading-[1.1] text-heading md:text-6xl">
-              Your ads should be printing leads, not burning cash.
+              Your ads should be{" "}
+              <span className="text-success">printing leads</span>, not{" "}
+              <span className="text-accent">burning cash</span>.
             </h1>
 
             <div className="mt-6 flex max-w-2xl items-start gap-4">
@@ -266,13 +274,22 @@ export default function Home() {
               />
               <p className="text-lg leading-relaxed">
                 I manage Meta Ads for concrete coatings, ADU builders,
-                remodelers, and home service companies. 29+ accounts. One
-                focus: cost per lead goes down, lead quality goes up.
+                remodelers, and home service companies.{" "}
+                <span className="font-semibold text-heading">29+ accounts.</span>{" "}
+                One focus: cost per lead goes{" "}
+                <span className="font-semibold text-success">down</span>, lead
+                quality goes{" "}
+                <span className="font-semibold text-success">up</span>.
               </p>
             </div>
 
             <div className="mt-8 flex flex-wrap items-center gap-6">
-              <CtaButton href={CALENDLY_URL}>Book a Free Audit Call →</CtaButton>
+              <CtaButton
+                href={CALENDLY_URL}
+                className="w-full text-center sm:w-auto md:px-8 md:py-4 md:text-base"
+              >
+                Book a Free Audit Call →
+              </CtaButton>
               <a
                 href="#results"
                 className="cursor-pointer text-[15px] text-body underline decoration-dim underline-offset-4 transition-colors duration-200 hover:text-heading"
@@ -280,6 +297,11 @@ export default function Home() {
                 See what I&apos;ve done for companies like yours ↓
               </a>
             </div>
+            <p className="mt-4 font-sans text-[13px] text-dim">
+              30 minutes
+              <span className="mx-2">·</span>No pitch deck
+              <span className="mx-2">·</span>No pressure
+            </p>
 
             {/* Video + proof stats */}
             <div className="mt-14 overflow-hidden rounded-lg border border-line bg-surface transition-colors duration-200 hover:border-[#2A3242]">
@@ -306,7 +328,7 @@ export default function Home() {
                         fill="none"
                         className="ml-1"
                       >
-                        <path d="M0 0L20 12L0 24V0Z" fill="#FF6B35" />
+                        <path d="M0 0L20 12L0 24V0Z" fill="#A78BFA" />
                       </svg>
                     </span>
                     <p className="max-w-md font-sans text-[15px] text-dim">
@@ -552,10 +574,15 @@ export default function Home() {
         </section>
 
         {/* ── Section 6: Final CTA ── */}
-        <section>
-          <div className="mx-auto max-w-3xl px-5 py-24 text-center md:py-32">
+        <section className="relative overflow-hidden">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute bottom-0 left-1/2 h-[420px] w-[720px] -translate-x-1/2 bg-[radial-gradient(ellipse_at_bottom,rgba(167,139,250,0.09),transparent_65%)]"
+          />
+          <div className="relative mx-auto max-w-3xl px-5 py-24 text-center md:py-32">
             <h2 className="font-display text-4xl font-bold leading-tight text-heading md:text-5xl">
-              Stop guessing. Let&apos;s fix your ads.
+              Stop guessing. Let&apos;s{" "}
+              <span className="text-accent">fix your ads</span>.
             </h2>
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed">
               Book a 30-minute audit call. I&apos;ll look at your account, tell
@@ -565,7 +592,10 @@ export default function Home() {
               you hire me or not.
             </p>
             <div className="mt-10">
-              <CtaButton href={CALENDLY_URL}>
+              <CtaButton
+                href={CALENDLY_URL}
+                className="w-full text-center sm:w-auto md:px-10 md:py-4 md:text-base"
+              >
                 Book Your Free Audit Call →
               </CtaButton>
             </div>
